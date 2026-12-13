@@ -21,7 +21,14 @@ Descarga la última versión desde [Releases](https://github.com/deepmappingchia
 
 También puedes registrarte y descargar desde [deepmapping-chiapas.mx/dpm-show-pro](https://deepmapping-chiapas.mx/dpm-show-pro/).
 
-Los instaladores aún no llevan firma digital de código, así que Windows SmartScreen puede mostrar un aviso. Elige «Más información» y luego «Ejecutar de todas formas». Comprueba el SHA-256 publicado en cada release.
+## Cómo instalar en Windows
+
+1. Descarga el instalador (**DPM-Show-Pro-Setup-2.8.0-ix.exe**).
+2. Si el navegador advierte sobre la descarga, elige **Conservar**.
+3. Si aparece «Windows protegió tu PC», haz clic en **Más información** y luego en **Ejecutar de todas formas**.
+4. Sigue el instalador y abre DPM Show Pro. Con internet, la prueba de 7 días empieza automáticamente.
+
+¿Por qué sale el aviso? DPM Show Pro es un programa nuevo y todavía no tiene firma digital de código. El aviso no significa que tenga un problema. Es seguro si lo descargas desde este repositorio o desde el sitio oficial deepmapping-chiapas.mx. Si quieres comprobarlo, compara el SHA-256 publicado en cada release.
 
 ## Requisitos del sistema
 

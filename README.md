@@ -16,14 +16,14 @@
 
 Descarga la última versión desde [Releases](https://github.com/deepmappingchiapasmx/dpm-show-pro-releases/releases/latest):
 
-- **DPM-Show-Pro-Setup-2.8.0-ix.exe**: instalador para Windows.
-- **DPM-Show-Pro-Portable-2.8.0-ix.exe**: versión portable, sin instalar.
+- **DPM-Show-Pro-Setup-2.8.1-ix.exe**: instalador para Windows.
+- **DPM-Show-Pro-Portable-2.8.1-ix.exe**: versión portable, sin instalar.
 
 También puedes registrarte y descargar desde [deepmapping-chiapas.mx/dpm-show-pro](https://deepmapping-chiapas.mx/dpm-show-pro/).
 
 ## Cómo instalar en Windows
 
-1. Descarga el instalador (**DPM-Show-Pro-Setup-2.8.0-ix.exe**).
+1. Descarga el instalador (**DPM-Show-Pro-Setup-2.8.1-ix.exe**).
 2. Si el navegador advierte sobre la descarga, elige **Conservar**.
 3. Si aparece «Windows protegió tu PC», haz clic en **Más información** y luego en **Ejecutar de todas formas**.
 4. Sigue el instalador y abre DPM Show Pro. Con internet, la prueba de 7 días empieza automáticamente.
@@ -44,8 +44,14 @@ La primera vez que abras el programa elige **Empezar prueba gratis de 7 días**.
 ## Comprar licencia
 
 - **$2,500 MXN**, pago único: licencia perpetua para 2 equipos.
-- Funciona hasta 30 días sin conexión.
+- Licencia perpetua: funciona sin conexión el tiempo que necesites; se valida sola cuando hay internet.
 - Compra en **https://deepmapping-chiapas.mx/dpm-show-pro/comprar/**: pagas con Mercado Pago y la clave te llega automáticamente por correo.
+
+## Cambios en 2.8.1
+
+- Licencia perpetua sin límite sin conexión: úsala sin internet el tiempo que haga falta; se valida sola cuando hay conexión.
+- La prueba gratis de 7 días es la única forma de probar el programa. Al terminar, sin compra, el programa no abre y muestra **Comprar licencia**.
+- Se retiró la edición Demo: ahora hay una sola edición.
 
 ## Cambios en 2.8.0
 
